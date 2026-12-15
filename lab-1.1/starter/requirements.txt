@@ -1,0 +1,4 @@
+# Tested with Python 3.11.9
+python-dotenv==1.2.4
+langchain-core==1.7.0
+langchain-openai==1.7.2

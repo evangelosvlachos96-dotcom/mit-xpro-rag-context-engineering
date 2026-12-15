@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-12-09T06:00:49.273232",
+  "pdf_count": 153,
+  "extracted_pages": 6105,
+  "chunk_count": 10138,
+  "retrieval_method": "BM25",
+  "top_k": 5,
+  "queries": 5
+}

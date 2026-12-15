@@ -1,0 +1,27 @@
+[2026-12-09T05:49:40] QUERY 1: What is program synthesis and how does it generate programs from specifications?
+retrieved=[('doc1', 4.0), ('doc2', 2.0), ('doc4', 2.0)]
+answer=Program synthesis is “generating programs automatically from a specification, such as input-output examples or a logical formula” [doc1].
+
+It generates programs by using a specification as the target, for example “input-output examples or a logical formula” [doc1]. One described method is sketching: “a programmer write[s] a partial program with holes, and a synthesizer fills the holes to satisfy a specification” [doc2].
+------------------------------------------------------------------------
+[2026-12-09T05:49:41] QUERY 2: How does the sketching approach use partial programs and holes?
+retrieved=[('doc2', 6.0), ('doc5', 2.0), ('doc1', 1.0)]
+answer=The sketching approach "lets a programmer write a partial program with holes, and a synthesizer fills the holes to satisfy a specification." In other words, the programmer writes the known parts of the program, leaves gaps, and the synthesizer completes them to meet the given specification.
+------------------------------------------------------------------------
+[2026-12-09T05:49:42] QUERY 3: What is retrieval-augmented generation and how does it reduce hallucinations?
+retrieved=[('doc3', 3.0), ('doc4', 2.0), ('doc2', 1.0)]
+answer=Retrieval-augmented generation is a method that “grounds a language model's answers in documents retrieved from a corpus.” It reduces hallucinations by using retrieved documents as support for the model’s responses, which “reducing hallucination.”
+------------------------------------------------------------------------
+[2026-12-09T05:49:43] QUERY 4: How does BM25 rank documents using term frequency and inverse document frequency?
+retrieved=[('doc4', 7.0), ('doc5', 2.0), ('doc2', 1.0)]
+answer=BM25 is described as “a keyword ranking function that scores documents by term frequency and inverse document frequency.” The documents do not explain the exact formula or how the two are combined, only that BM25 uses both term frequency and inverse document frequency to score documents.
+------------------------------------------------------------------------
+[2026-12-09T05:49:45] QUERY 5: What is the difference between keyword retrieval and semantic vector search?
+retrieved=[('doc5', 4.0), ('doc4', 3.0), ('doc2', 2.0)]
+answer=Keyword retrieval and semantic vector search differ in how they rank documents:
+
+- **Keyword retrieval** uses matching terms. As the document says, **“BM25 is a keyword ranking function that scores documents by term frequency and inverse document frequency.”**
+- **Semantic vector search** uses embeddings. The document says it **“embeds text into dense vectors and ranks documents by cosine similarity to the query embedding.”**
+
+So, keyword retrieval relies on word overlap and term statistics, while semantic vector search relies on vector similarity between meanings represented as embeddings.
+------------------------------------------------------------------------
